@@ -42,6 +42,7 @@
             ".config/discord"
             ".config/vesktop"
             ".config/cake_wallet"
+            ".config/obsidian"
             ".local"
             ".cache"
             {
