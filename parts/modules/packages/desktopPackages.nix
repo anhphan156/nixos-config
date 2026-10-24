@@ -63,6 +63,7 @@
           baobab
           self'.packages.cakeWallet
           tor-browser
+          google-chrome # for geforce now only
           obsidian
           myAnki
         ];
