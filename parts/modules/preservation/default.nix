@@ -43,6 +43,7 @@
             ".config/vesktop"
             ".config/cake_wallet"
             ".config/obsidian"
+            ".config/Proton Pass"
             ".local"
             ".cache"
             {

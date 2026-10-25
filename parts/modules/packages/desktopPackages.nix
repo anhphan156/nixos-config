@@ -50,6 +50,7 @@
           man-pages
           pass
           proton-pass-cli
+          proton-pass
           sbctl
           memeGen
           nom
