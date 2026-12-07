@@ -14,7 +14,6 @@
     import-tree.url = "github:denful/import-tree";
     wrappers.url = "github:lassulus/wrappers";
     preservation.url = "github:nix-community/preservation";
-    hermes-agent.url = "github:NousResearch/hermes-agent";
     lanzaboote = {
       url = "github:nix-community/lanzaboote/v1.1.0";
       inputs.nixpkgs.follows = "nixpkgs";
